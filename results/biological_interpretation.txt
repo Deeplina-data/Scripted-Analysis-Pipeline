@@ -1,0 +1,21 @@
+
+HUMAN HBB BIOINFORMATICS REPORT
+
+Query: Human Hemoglobin Subunit Beta
+UniProt ID: P68871
+Sequence length: 147
+
+Total cleaned matches: 100
+Significant matches: 100
+Top matches selected: 10
+
+Best matching accession: AAX37051.1
+Percentage identity: 100.0%
+E-value: 1.02e-102
+Bit score: 301
+
+Interpretation:
+The BLASTp analysis identified protein sequences
+similar to the human HBB query. Sequence similarity
+may suggest evolutionary or functional relatedness,
+but does not independently establish identical function.
